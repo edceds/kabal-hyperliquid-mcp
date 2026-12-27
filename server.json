@@ -1,0 +1,6 @@
+{
+  "name": "io.github.edceds/kabal-hyperliquid-mcp",
+  "description": "Free Hyperliquid whale book, wallet moves, liquidations and leaderboard. No key.",
+  "version": "1.0.0",
+  "remotes": [{ "type": "streamable-http", "url": "https://91-90-81-119.sslip.io/api/hl/mcp" }]
+}
